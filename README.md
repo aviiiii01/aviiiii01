@@ -2,7 +2,6 @@
 
 # 💫 About Me:
 **AI/ML Engineer · Generative AI, Agentic Systems & RAG**
-
 I build LLM-powered apps that make it past the demo stage: RAG pipelines, multi-agent workflows, and FastAPI services.
 
 🔭 I’m currently working on Reachio which is a Auto email Platform.<br>👯 I’m looking to collaborate on Open-source GenAI, RAG, and agentic AI projects<br>🤝 I’m looking for help with Scaling and evaluating RAG pipelines in production<br>🌱 I’m currently learning Advanced agent orchestration, LLM evaluation, MCP servers and Azure.<br>💬 Ask me about LangChain, LangGraph, RAG, FastAPI, and building LLM apps<br>⚡ Fun fact I've solved 400+ coding problems.
